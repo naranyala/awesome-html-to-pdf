@@ -186,6 +186,7 @@ Ready-to-use Docker images, online SaaS APIs, and web editors for PDF generation
 * **Online Editors:**
   * [Dillinger](https://dillinger.io/) - A cloud-enabled, HTML5, buzzword-ridden Markdown editor that exports directly to PDF.
   * [StackEdit](https://stackedit.io/) - In-browser Markdown editor with powerful PDF export functionality.
+  * [PDFMDTools](https://pdfmdtools.com/markdown-to-pdf) - Browser-based Markdown editor with local PDF export, table header repetition and optional page breaks before level-two headings.
 * **Docker & Self-Hosted:**
   * [Gotenberg](https://gotenberg.dev/) - A Docker-powered stateless API for PDF generation. Uses Chromium and LibreOffice under the hood. Very popular for microservice architectures.
   * [Browserless](https://www.browserless.io/) - A cloud or self-hosted service for running headless Chrome workloads, including heavy PDF generation.
